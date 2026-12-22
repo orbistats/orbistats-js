@@ -1,0 +1,11 @@
+{
+  "name": "@orbistats/sdk",
+  "version": "0.1.0",
+  "description": "JavaScript client for the Orbistats Sports Data API",
+  "type": "module",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "files": ["src"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "private": true
+}
